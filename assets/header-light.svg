@@ -436,5 +436,5 @@
 <circle cx="833" cy="203" r="5.70" fill="#257de0" opacity="1.00"/>
 <text x="0" y="92" font-size="46" font-weight="700" fill="#1f2328" text-anchor="start">Diego Bruno</text>
 <text x="1" y="128" font-size="20" font-weight="500" fill="#1f2328" text-anchor="start">Computer engineer</text>
-<text x="1" y="156" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">LLM post-training, GPU computing, industrial security</text>
+<text x="1" y="156" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">LLM post-training, GPU computing, cybersecurity</text>
 </svg>

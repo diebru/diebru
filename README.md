@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Diego Bruno, computer engineer. LLM post-training, GPU computing, industrial security.">
+  <img src="assets/header-light.svg" width="100%" alt="Diego Bruno, computer engineer. LLM post-training, GPU computing, cybersecurity.">
 </picture>
 
 I train and evaluate language models, and I like knowing what happens underneath: how much energy a run
@@ -46,7 +46,7 @@ The code, the 20 LoRA adapters and all the measurements are public.
 **Languages** &nbsp; Python, C, C++, CUDA, SQL, Java, Kotlin
 <br>**Language models** &nbsp; PyTorch, Transformers, PEFT, LLaMA-Factory, vLLM
 <br>**Systems** &nbsp; Linux, Docker, Git, GitHub Actions, Nsight Compute, Raspberry Pi
-<br>**Industrial security** &nbsp; Modbus/TCP, MQTT, threat modeling, MITRE ATT&CK for ICS
+<br>**Cybersecurity** &nbsp; Modbus/TCP, MQTT, threat modeling, MITRE ATT&CK for ICS
 
 ## Education
 
