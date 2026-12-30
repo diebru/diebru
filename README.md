@@ -37,9 +37,9 @@ The code, the 20 LoRA adapters and all the measurements are public.
 |---|---|---|
 | [**GDAL interpolation on GPU**](https://github.com/diebru/progetto_SDM_idw) | From 8.7 s on one CPU thread to 6.7 ms on an RTX A6000, about 1300x, with the output checked against GDAL | CUDA, C, Nsight Compute |
 | [**Cold chain OT testbed**](https://github.com/diebru/cold-chain-ot-testbed) | A simulated refrigeration plant for security tests: controllers, supervisor, alarms, a threat model and three attack scenarios. In progress | Python, Modbus/TCP, MQTT, Docker |
+| [**Cargo service**](https://github.com/diebru/cargoservice-distributed-system) | A robot that loads containers into a ship's hold. Team of three: I worked on the hold model, the sonar and LED on Raspberry Pi, and the tests | Kotlin, Java, MQTT |
 | [**Redundant sensor voter**](https://github.com/diebru/redundant-sensor-voter) | Majority voting that masks faulty aircraft sensors: no missed deadline in 209,349 real-time activations | C++20, Linux, CMake |
 | [**COVID-19 in Italy**](https://github.com/diebru/covid-italy-database) | A normalised and tested database of the first wave, moved from Oracle to PostgreSQL | SQL, PL/pgSQL, PL/SQL |
-| [**Cargo service**](https://github.com/diebru/cargoservice-distributed-system) | A robot that loads containers into a ship's hold. Team of three: I worked on the hold model, the sonar and LED on Raspberry Pi, and the tests | Kotlin, Java, MQTT |
 
 ## Tools
 
